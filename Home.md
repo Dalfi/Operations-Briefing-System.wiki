@@ -1,4 +1,4 @@
-# Welcome to the Operations-Briefing-System wiki!
+# Welcome to the Operations Briefing System wiki!
 ![LOGO](https://ar-gcp-cdn.bistudio.com/image/c963/410701ff93262aae40169b03680c4e540f53e99dc1078fcbe35b83146881/33401.jpg)
 
 
