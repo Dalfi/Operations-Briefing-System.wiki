@@ -15,3 +15,13 @@ If you wish to define presentations global for your mod then all you have to do 
 ## Mission Config
 If you want to define presentations on a mission basis then you need to create your own config files of the type "OBS_PresentationConfig_List". 
 Then you need to set the "Presentations List" attribute on your game mode entity.
+
+## Components
+### OBS_PresentationDeviceComponent
+The following attributes can be configured:
+- ****Brightness:**** Defines the inital brightness of the device (0 = min Brightness, 1= max Brightness).
+- ****DeviceGroup:**** Identifier of the group for this device. Devices of the same group show the same presentation and slides.
+
+### OBS_PresentationControllerComponent 
+The following attributes can be configured:
+- ****DeviceGroup:**** Identifier of the group for this controller. 
