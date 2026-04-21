@@ -10,6 +10,7 @@ The Operations Briefing System (OBS) provides commanders and units with a struct
 - Presentations can be configured global or for a mission on the gamemode
 - Presentations are configuration files and contain just a list of texutres that get displayed in order
 - Ability to change the brightness of monitors in GM
+- Devices can be grouped, and presentations are displayed per group
 
 ### Hint
 The Monitors display the textures on rendertextures which means that the monitors should be turned off if not in use. Textures get scaled to fit the display area, if you wish to avoid stretching your texture should be in the aspect ratio 16:9.
