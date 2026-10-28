@@ -1,4 +1,4 @@
-# Adding other your own monitors
+# Adding your own monitors
 OBS supports adding your own monitors with different 3D models. If you do this please give credit to me and this mod.
 
 ## Create UI layout
